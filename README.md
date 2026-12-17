@@ -1,8 +1,8 @@
 # Nour ELHADJ-MIMOUNE
 
-Alternant MIAGE, Développeur Full-Stack & Data Analyst basé à Paris, Île-de-France.
+Étudiant en Master 2 MIAGE, Développeur Full-Stack & Data, basé à Paris, Île-de-France.
 
-Master 2 MIAGE (spécialité Systèmes d'Information Fiables et Intelligence des Données) à l'Université Paris Nanterre, à partir de septembre 2026, en alternance (3 semaines entreprise / 3 semaines formation).
+Master 2 MIAGE (spécialité Systèmes d'Information Fiables et Intelligence des Données) à l'Université Paris Nanterre (2026-2027).
 
 **Portfolio en ligne : [nourelislm93700.github.io/My-Portfolio](https://nourelislm93700.github.io/My-Portfolio)**
 
@@ -13,7 +13,7 @@ Comment consulter le portfolio : Téléchargez le projet en cliquant sur **Code*
 
 ## Profil
 
-Apprenti Chef de Projet IT/AI en Master MIAGE (Systèmes d'Information Fiables et Intelligence des Données) à l'Université Paris Nanterre, je me spécialise dans le pilotage de projets IT et l'exploitation de la donnée. Cette double compétence s'appuie sur trois expériences en entreprise qui m'ont permis de développer des applications web robustes (Java/Spring Boot, JavaScript, PHP) tout en conduisant des missions d'analyse et de reporting data (Python, SQL, Power BI). Curieux et rigoureux, j'aime autant coder une fonctionnalité que structurer un besoin, suivre un planning de développement ou construire un tableau de bord décisionnel. Je recherche un contrat d'apprentissage de 12 mois pour la rentrée 2026, disponible en rythme 2j/3j, full disponible à partir de mars 2027.
+Étudiant en Master 2 MIAGE (Systèmes d'Information Fiables et Intelligence des Données) à l'Université Paris Nanterre, je me spécialise dans le pilotage de projets IT et l'exploitation de la donnée. Cette double compétence s'appuie sur trois expériences en entreprise qui m'ont permis de développer des applications web robustes (Java/Spring Boot, JavaScript, PHP) tout en conduisant des missions d'analyse et de reporting data (Python, SQL, Power BI). Curieux et rigoureux, j'aime autant coder une fonctionnalité que structurer un besoin, suivre un planning de développement ou construire un tableau de bord décisionnel. Je recherche une alternance à partir de janvier 2027 (2 jours école / 3 jours entreprise, temps plein dès mars 2027) ou un stage de fin d'études de 6 mois à temps plein dès mars 2027, comme Data Engineer, Développeur Full-Stack ou Chef de Projet IA & Data / Product Owner.
 
 ## Compétences clés
 
@@ -30,7 +30,10 @@ Apprenti Chef de Projet IT/AI en Master MIAGE (Systèmes d'Information Fiables e
 **Data & Analytics**
 
 - Analyse de données (Python, SQL)
-- Modélisation de données : MySQL, MongoDB
+- Pipelines ETL/ELT, architecture Médaillon
+- Databricks, Snowflake, Delta Lake
+- Apache Spark, Apache Kafka, Apache Hive
+- Modélisation de données : MySQL, Oracle, MongoDB
 - Power BI, Google Data Studio, Tableau
 - Reporting automatisé
 - Jupyter Notebook, Dataiku
@@ -47,7 +50,7 @@ Apprenti Chef de Projet IT/AI en Master MIAGE (Systèmes d'Information Fiables e
 - Tests & documentation
 - Modélisation UML, Merise
 - N8N, Power Automate, Zapier, Make
--CI/CD : GitHub Actions, GitLab CI
+- CI/CD : GitHub Actions, GitLab CI
 
 Le détail complet des compétences est disponible sur le [portfolio](https://nourelislm93700.github.io/My-Portfolio).
 
@@ -55,6 +58,10 @@ Le détail complet des compétences est disponible sur le [portfolio](https://no
 
 | Projet | Description | Technologies |
 |---|---|---|
+| [Musée 2046](https://github.com/nourelislm93700/nuit-info-2026-musee) | Nuit de l'Info 2026 : musée web des réussites de l'humanité (2006-2046) avec assistant IA DocAgent (projet d'équipe) | Java, Spring Boot, JavaScript, Mistral / Ollama, Docker |
+| [TechCrunch Scraper](https://github.com/nourelislm93700/techcrunch-scraper) | Collecte des articles des 22 catégories de TechCrunch, stockage MySQL, API REST et interface web | Python, FastAPI, MySQL, Docker, pytest |
+| Application temps réel Kafka | Architecture multi-services : producteurs/consommateurs Kafka, stockage MinIO, interface temps réel | Python, Apache Kafka, Docker, MinIO, Plotly Dash |
+| [Étude GitSkills (MSR 2027)](https://github.com/nourelislm93700/gitskills-maintenance-study) | Étude de la maintenance des skills d'agents IA sur GitHub (projet d'équipe, RQ3 : skills dupliqués) | Python, Jupyter |
 | [ELEKWAN](https://github.com/nourelislm93700/ELEKWAN) | Site vitrine pour Wanelec, entreprise d'électricité générale (stage LyeSmarTeck) | HTML, CSS, JavaScript |
 | [Café Bourgeois](https://github.com/nourelislm93700/Cafe-Bourgeois) | Site pour un restaurant gastronomique parisien : vitrine, réservation, compte client | HTML, CSS, JavaScript, PHP, MySQL |
 | [Bibliothèque IDF](https://github.com/nadaBoussetta/devOps) | Back-end Spring Boot d'une plateforme de gestion de bibliothèque (projet d'équipe) | Java, Spring Boot, API REST |
@@ -87,6 +94,7 @@ Le détail complet des compétences est disponible sur le [portfolio](https://no
 - Email : [nour75004@gmail.com](mailto:nour75004@gmail.com)
 - Téléphone : 07 80 28 27 44
 - GitHub : [github.com/nourelislm93700](https://github.com/nourelislm93700)
+- LinkedIn : [linkedin.com/in/nour-elhadj-mimoune](https://www.linkedin.com/in/nour-elhadj-mimoune/)
 - Localisation : Paris, Île-de-France
 
-Disponible pour une alternance à partir de septembre 2026, rythme 2 jours / 3 jours.
+Disponible pour une alternance à partir de janvier 2027 (2 jours école / 3 jours entreprise, temps plein dès mars 2027) ou un stage de 6 mois dès mars 2027.

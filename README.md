@@ -13,7 +13,7 @@ Comment consulter le portfolio : Téléchargez le projet en cliquant sur **Code*
 
 ## Profil
 
-Étudiant en Master 2 MIAGE (Systèmes d'Information Fiables et Intelligence des Données) à l'Université Paris Nanterre, je me spécialise dans le pilotage de projets IT et l'exploitation de la donnée. Cette double compétence s'appuie sur trois expériences en entreprise qui m'ont permis de développer des applications web robustes (Java/Spring Boot, JavaScript, PHP) tout en conduisant des missions d'analyse et de reporting data (Python, SQL, Power BI). Curieux et rigoureux, j'aime autant coder une fonctionnalité que structurer un besoin, suivre un planning de développement ou construire un tableau de bord décisionnel. Je recherche une alternance à partir de janvier 2027 (2 jours école / 3 jours entreprise, temps plein dès mars 2027) ou un stage de fin d'études de 6 mois à temps plein dès mars 2027, comme Data Engineer, Développeur Full-Stack ou Chef de Projet IA & Data / Product Owner.
+Étudiant en Master 2 MIAGE (Systèmes d'Information Fiables et Intelligence des Données) à l'Université Paris Nanterre, je me spécialise dans le pilotage de projets IT et l'exploitation de la donnée. Cette double compétence s'appuie sur deux expériences en entreprise qui m'ont permis de développer des applications web robustes (Java/Spring Boot, JavaScript, PHP) tout en conduisant des missions d'analyse et de reporting data (Python, SQL, Power BI). Curieux et rigoureux, j'aime autant coder une fonctionnalité que structurer un besoin, suivre un planning de développement ou construire un tableau de bord décisionnel. Je recherche une alternance à partir de janvier 2027 (2 jours école / 3 jours entreprise, temps plein dès mars 2027) ou un stage de fin d'études de 6 mois à temps plein dès mars 2027, comme Data Engineer, Développeur Full-Stack ou Chef de Projet IA & Data / Product Owner.
 
 ## Compétences clés
 
@@ -73,7 +73,7 @@ Le détail complet des compétences est disponible sur le [portfolio](https://no
 ## Expérience professionnelle 
 
 **Développeur Full-Stack (frontEnd - BackEnd), LyeSmarTeck, Paris (mai à août 2025)**
-**Assistant Chef de Projet Web, WebNova Solutions, Paris (juin à septembre 2024)**
+
 **Assistant Chef de Projet SI & Data Analyst, RATP Dev El Djazaïr, Alger (juin à août 2023)**
 
 ## Formation
